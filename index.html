@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FalcoDigi Works — Elevate Your Digital Success</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- PARTICLE CANVAS -->
+  <canvas id="particles"></canvas>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <img src="logo.png" alt="FalcoDigi Works"/>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="https://wa.me/918451055384" target="_blank" class="nav-cta">
+        <span>Hire Us</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-noise"></div>
+    <div class="hero-left">
+      <div class="hero-eyebrow">
+        <div class="eyebrow-dot"></div>
+        <span>Digital Agency · Est. 2026</span>
+      </div>
+      <h1 class="hero-heading">
+        <span class="line">WE BUILD</span>
+        <span class="line accent-line">DIGITAL</span>
+        <span class="line">EMPIRES</span>
+      </h1>
+      <p class="hero-desc">Websites. Brands. Logos. Graphics — forged with precision, speed, and AI-powered creativity that puts your business miles ahead.</p>
+      <div class="hero-actions">
+        <a href="#portfolio" class="cta-primary">
+          <span>See Our Work</span>
+          <div class="cta-icon"><i class="fa-solid fa-arrow-right"></i></div>
+        </a>
+        <a href="https://wa.me/918451055384" target="_blank" class="cta-secondary">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>WhatsApp Us</span>
+        </a>
+      </div>
+      <div class="hero-metrics">
+        <div class="metric">
+          <div class="metric-val"><span class="count" data-target="50">0</span>+</div>
+          <div class="metric-label">Projects</div>
+        </div>
+        <div class="metric-sep"></div>
+        <div class="metric">
+          <div class="metric-val"><span class="count" data-target="30">0</span>+</div>
+          <div class="metric-label">Clients</div>
+        </div>
+        <div class="metric-sep"></div>
+        <div class="metric">
+          <div class="metric-val"><span class="count" data-target="48">0</span>h</div>
+          <div class="metric-label">Delivery</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="orb-wrap">
+        <div class="orb o1"></div>
+        <div class="orb o2"></div>
+        <div class="orb o3"></div>
+        <img src="logo.png" alt="FalcoDigi Works" class="hero-logo-img"/>
+      </div>
+      <div class="pill p1"><i class="fa-solid fa-code"></i> Web Dev</div>
+      <div class="pill p2"><i class="fa-solid fa-pen-nib"></i> Branding</div>
+      <div class="pill p3"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Design</div>
+      <div class="pill p4"><i class="fa-solid fa-mobile-screen"></i> Mobile First</div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Web Development</span><span class="mx">✦</span>
+      <span>Logo Design</span><span class="mx">✦</span>
+      <span>Brand Identity</span><span class="mx">✦</span>
+      <span>AI Graphics</span><span class="mx">✦</span>
+      <span>Business Cards</span><span class="mx">✦</span>
+      <span>Landing Pages</span><span class="mx">✦</span>
+      <span>Brand Kits</span><span class="mx">✦</span>
+      <span>Web Development</span><span class="mx">✦</span>
+      <span>Logo Design</span><span class="mx">✦</span>
+      <span>Brand Identity</span><span class="mx">✦</span>
+      <span>AI Graphics</span><span class="mx">✦</span>
+      <span>Business Cards</span><span class="mx">✦</span>
+      <span>Landing Pages</span><span class="mx">✦</span>
+      <span>Brand Kits</span><span class="mx">✦</span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="sec-label"><div class="sl"></div><span>What We Do</span><div class="sl"></div></div>
+      <h2 class="sec-title">Our <em>Services</em></h2>
+      <div class="svc-grid">
+        <div class="svc-card" data-num="01">
+          <div class="svc-head">
+            <div class="svc-icon"><i class="fa-solid fa-globe"></i></div>
+            <div class="svc-arr"><i class="fa-solid fa-arrow-up-right"></i></div>
+          </div>
+          <h3>Website Development</h3>
+          <p>Blazing-fast, responsive websites that convert visitors into customers. Built clean, built to last.</p>
+          <ul><li>Business Websites</li><li>Landing Pages</li><li>Portfolio Sites</li><li>WordPress</li></ul>
+          <div class="svc-price">From ₹2,000</div>
+        </div>
+        <div class="svc-card svc-hot" data-num="02">
+          <div class="svc-badge">⚡ Most Popular</div>
+          <div class="svc-head">
+            <div class="svc-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <div class="svc-arr"><i class="fa-solid fa-arrow-up-right"></i></div>
+          </div>
+          <h3>Complete Brand Package</h3>
+          <p>Your entire digital identity in one deal. Logo, website, brand kit, business card — done in days.</p>
+          <ul><li>Logo + Brand Kit</li><li>Business Card</li><li>Full Website</li><li>Unlimited Revisions</li></ul>
+          <div class="svc-price">From ₹5,000</div>
+        </div>
+        <div class="svc-card" data-num="03">
+          <div class="svc-head">
+            <div class="svc-icon"><i class="fa-solid fa-pen-nib"></i></div>
+            <div class="svc-arr"><i class="fa-solid fa-arrow-up-right"></i></div>
+          </div>
+          <h3>Logo & Brand Identity</h3>
+          <p>AI-powered, human-refined logos that make people remember your brand forever.</p>
+          <ul><li>Logo Design</li><li>Color Palette</li><li>Typography</li><li>Brand Guidelines</li></ul>
+          <div class="svc-price">From ₹800</div>
+        </div>
+        <div class="svc-card" data-num="04">
+          <div class="svc-head">
+            <div class="svc-icon"><i class="fa-solid fa-image"></i></div>
+            <div class="svc-arr"><i class="fa-solid fa-arrow-up-right"></i></div>
+          </div>
+          <h3>Graphic Design</h3>
+          <p>Scroll-stopping visuals for social media, banners, flyers and marketing materials.</p>
+          <ul><li>Social Media Posts</li><li>Banners & Flyers</li><li>Business Cards</li><li>AI Art</li></ul>
+          <div class="svc-price">From ₹500</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="whyus" id="whyus">
+    <div class="whyus-big-text">FALCO</div>
+    <div class="container">
+      <div class="sec-label"><div class="sl"></div><span>Why Choose Us</span><div class="sl"></div></div>
+      <h2 class="sec-title">Built <em>Different</em></h2>
+      <div class="why-grid">
+        <div class="why-card"><div class="why-n">01</div><i class="fa-solid fa-bolt why-i"></i><h4>48hr Delivery</h4><p>Most projects delivered in under 48 hours. Speed is our superpower.</p></div>
+        <div class="why-card"><div class="why-n">02</div><i class="fa-solid fa-indian-rupee-sign why-i"></i><h4>Budget Friendly</h4><p>Agency quality at freelancer prices. No hidden charges, ever.</p></div>
+        <div class="why-card"><div class="why-n">03</div><i class="fa-solid fa-wand-magic-sparkles why-i"></i><h4>AI Powered</h4><p>We use cutting-edge AI tools to deliver results traditional agencies can't match.</p></div>
+        <div class="why-card"><div class="why-n">04</div><i class="fa-solid fa-headset why-i"></i><h4>Direct Support</h4><p>Talk directly to the person building your project. No middlemen, ever.</p></div>
+        <div class="why-card"><div class="why-n">05</div><i class="fa-solid fa-mobile-screen why-i"></i><h4>Mobile First</h4><p>Every design is built mobile-first, then scaled perfectly to desktop.</p></div>
+        <div class="why-card"><div class="why-n">06</div><i class="fa-solid fa-infinity why-i"></i><h4>∞ Revisions</h4><p>We iterate until you love it. Your satisfaction is non-negotiable.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="sec-label"><div class="sl"></div><span>Our Work</span><div class="sl"></div></div>
+      <h2 class="sec-title">Live <em>Projects</em></h2>
+      <div class="port-grid">
+        <a href="https://proctocare.vercel.app" target="_blank" class="port-card port-lg">
+          <div class="port-screen">
+            <iframe src="https://proctocare.vercel.app" title="ProctoCare" scrolling="no" loading="lazy" tabindex="-1"></iframe>
+            <div class="port-overlay">
+              <span class="port-tag">Healthcare Website</span>
+              <h3>ProctoCare</h3>
+              <p>Live medical website built for a real client with modern UI.</p>
+              <div class="port-link">Visit Live Site <i class="fa-solid fa-arrow-up-right"></i></div>
+            </div>
+          </div>
+        </a>
+        <a href="https://saeedahmedfa.vercel.app" target="_blank" class="port-card">
+          <div class="port-screen">
+            <iframe src="https://saeedahmedfa.vercel.app" title="Saeed Ahmed" scrolling="no" loading="lazy" tabindex="-1"></iframe>
+            <div class="port-overlay">
+              <span class="port-tag">Portfolio Website</span>
+              <h3>Saeed Ahmed FA</h3>
+              <p>Clean professional portfolio built with modern design.</p>
+              <div class="port-link">Visit Live Site <i class="fa-solid fa-arrow-up-right"></i></div>
+            </div>
+          </div>
+        </a>
+        <div class="port-card port-yours">
+          <div class="port-screen port-coming-screen">
+            <div class="port-coming-inner">
+              <div class="port-plus">+</div>
+              <span>Your Project</span>
+              <p>Be our next success story</p>
+              <a href="https://wa.me/918451055384" target="_blank" class="port-coming-cta">Start Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="sec-label"><div class="sl"></div><span>Transparent Pricing</span><div class="sl"></div></div>
+      <h2 class="sec-title">Simple <em>Pricing</em></h2>
+      <div class="price-grid">
+        <div class="price-card">
+          <div class="price-tier">Starter</div>
+          <div class="price-amt">₹1,500</div>
+          <div class="price-sub">Perfect for logo & basic branding</div>
+          <ul class="price-list">
+            <li class="y"><i class="fa-solid fa-check"></i> Logo Design</li>
+            <li class="y"><i class="fa-solid fa-check"></i> Business Card</li>
+            <li class="y"><i class="fa-solid fa-check"></i> 2 Revisions</li>
+            <li class="y"><i class="fa-solid fa-check"></i> 48hr Delivery</li>
+            <li class="n"><i class="fa-solid fa-xmark"></i> Website</li>
+            <li class="n"><i class="fa-solid fa-xmark"></i> Brand Kit</li>
+          </ul>
+          <a href="https://wa.me/918451055384?text=Hi!%20I'm%20interested%20in%20the%20Starter%20package." target="_blank" class="price-btn">Get Started</a>
+        </div>
+        <div class="price-card price-featured">
+          <div class="price-crown">🔥 Best Value</div>
+          <div class="price-tier">Growth</div>
+          <div class="price-amt">₹3,500</div>
+          <div class="price-sub">Website + Branding combo</div>
+          <ul class="price-list">
+            <li class="y"><i class="fa-solid fa-check"></i> Logo Design</li>
+            <li class="y"><i class="fa-solid fa-check"></i> Business Card</li>
+            <li class="y"><i class="fa-solid fa-check"></i> Unlimited Revisions</li>
+            <li class="y"><i class="fa-solid fa-check"></i> 3 Page Website</li>
+            <li class="y"><i class="fa-solid fa-check"></i> Mobile Responsive</li>
+            <li class="n"><i class="fa-solid fa-xmark"></i> Full Brand Kit</li>
+          </ul>
+          <a href="https://wa.me/918451055384?text=Hi!%20I'm%20interested%20in%20the%20Growth%20package." target="_blank" class="price-btn price-btn-hot">Get Started</a>
+        </div>
+        <div class="price-card">
+          <div class="price-tier">Complete</div>
+          <div class="price-amt">₹6,000</div>
+          <div class="price-sub">Full digital identity package</div>
+          <ul class="price-list">
+            <li class="y"><i class="fa-solid fa-check"></i> Logo + Brand Kit</li>
+            <li class="y"><i class="fa-solid fa-check"></i> Business Card</li>
+            <li class="y"><i class="fa-solid fa-check"></i> Unlimited Revisions</li>
+            <li class="y"><i class="fa-solid fa-check"></i> 5 Page Website</li>
+            <li class="y"><i class="fa-solid fa-check"></i> Mobile Responsive</li>
+            <li class="y"><i class="fa-solid fa-check"></i> Full Brand Kit</li>
+          </ul>
+          <a href="https://wa.me/918451055384?text=Hi!%20I'm%20interested%20in%20the%20Complete%20package." target="_blank" class="price-btn">Get Started</a>
+        </div>
+      </div>
+      <div class="price-note">
+        <i class="fa-solid fa-circle-info"></i>
+        All prices are negotiable. Custom packages available.
+        <a href="https://wa.me/918451055384" target="_blank">Chat with us →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-wrap">
+      <div class="about-vis">
+        <div class="about-glow"></div>
+        <img src="logo.png" alt="FalcoDigi Works" class="about-logo"/>
+        <div class="about-chip ac1"><i class="fa-solid fa-star"></i> 5.0 Rated</div>
+        <div class="about-chip ac2"><i class="fa-solid fa-bolt"></i> 48hr Delivery</div>
+        <div class="about-chip ac3"><i class="fa-solid fa-shield-halved"></i> Trusted Agency</div>
+      </div>
+      <div class="about-txt">
+        <div class="sec-label left-label"><div class="sl"></div><span>About Us</span></div>
+        <h2 class="sec-title ta-left">We Are <em>FalcoDigi Works</em></h2>
+        <p>FalcoDigi Works is a young, fire digital agency on a mission to help businesses dominate the online world. We blend human creativity with AI-powered tools to deliver results that look like they cost 10x more.</p>
+        <p>From a small local shop to a startup — every business deserves a powerful digital presence. That's our mission.</p>
+        <div class="skill-bars">
+          <div class="sk"><div class="sk-label"><span>Web Development</span><span>95%</span></div><div class="sk-track"><div class="sk-fill" data-w="95"></div></div></div>
+          <div class="sk"><div class="sk-label"><span>Logo & Branding</span><span>90%</span></div><div class="sk-track"><div class="sk-fill" data-w="90"></div></div></div>
+          <div class="sk"><div class="sk-label"><span>Graphic Design</span><span>88%</span></div><div class="sk-track"><div class="sk-fill" data-w="88"></div></div></div>
+          <div class="sk"><div class="sk-label"><span>AI Design Tools</span><span>97%</span></div><div class="sk-track"><div class="sk-fill" data-w="97"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-glow"></div>
+    <div class="container">
+      <div class="sec-label"><div class="sl"></div><span>Get In Touch</span><div class="sl"></div></div>
+      <h2 class="sec-title">Let's Build Something <em>Legendary</em></h2>
+      <p class="contact-sub">Ready to elevate your business? Reach out — we respond fast.</p>
+      <div class="contact-cards">
+        <a href="https://wa.me/918451055384" target="_blank" class="cc wc">
+          <div class="cc-icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <div class="cc-txt">
+            <span>WhatsApp</span>
+            <h3>+91 8451055384</h3>
+            <p>Usually replies within minutes</p>
+          </div>
+          <div class="cc-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+        </a>
+        <a href="mailto:falcodigi123@gmail.com" class="cc ec">
+          <div class="cc-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div class="cc-txt">
+            <span>Email</span>
+            <h3>falcodigi123@gmail.com</h3>
+            <p>For detailed project briefs</p>
+          </div>
+          <div class="cc-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+        </a>
+        <a href="https://instagram.com/falcodigiworks" target="_blank" class="cc ic">
+          <div class="cc-icon"><i class="fa-brands fa-instagram"></i></div>
+          <div class="cc-txt">
+            <span>Instagram</span>
+            <h3>@falcodigiworks</h3>
+            <p>See our latest work</p>
+          </div>
+          <div class="cc-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+        </a>
+      </div>
+      <a href="https://wa.me/918451055384?text=Hi%20FalcoDigi%20Works!%20I%20want%20to%20discuss%20a%20project." target="_blank" class="big-wa-btn">
+        <i class="fa-brands fa-whatsapp"></i>
+        Start Your Project — It's Free to Talk!
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="logo.png" alt="FalcoDigi Works"/>
+        <p>Elevate Your Digital Success</p>
+      </div>
+      <div class="footer-nav">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://wa.me/918451055384" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://instagram.com/falcodigiworks" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="mailto:falcodigi123@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 FalcoDigi Works · All Rights Reserved</p>
+      <p>Built with 🦅 by FalcoDigi Works</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
